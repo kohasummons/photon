@@ -51,7 +51,7 @@ export function LoginForm({
               </div>
               <span className="sr-only">Photon</span>
             </a>
-            <h1 className="text-xl font-bold">Welcome to Photon</h1>
+            <h1 className="text-xl font-bold">BYE TO Photon</h1>
             <div className="text-center text-sm">
               Don&apos;t have an account?{" "}
               <a href="/register" className="underline underline-offset-4">
